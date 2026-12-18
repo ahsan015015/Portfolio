@@ -1,679 +1,105 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/PageMode /UseNone
-/Pages 2 0 R
-/Type /Catalog
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
 >>
 endobj
 2 0 obj
 <<
-/Count 2
-/Kids [ 3 0 R 9 0 R ]
-/Type /Pages
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Contents 12 0 R
-/MediaBox [ 0 0 612 792 ]
-/Parent 2 0 R
-/Resources <<
-/Font 5 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Length 9730
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-BT /F1 7.4 Tf 8.88 TL ET
-.294118 .333333 .388235 rg
-.835294 .854902 .882353 RG
-.5 w
-n 36 33.12 m 576 33.12 l S
-BT 1 0 0 1 36 24.48 Tm (Ahsan Ali  |  ahsan015015@gmail.com  |  ahsan015015.github.io/Portfolio) Tj T* ET
-BT 1 0 0 1 538.149 24.48 Tm (Page 1 of 2) Tj T* ET
-Q
-q
-1 0 0 1 42 741.02 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 2 Tm /F2 18.5 Tf 20.5 TL 213.643 0 Td (AHSAN ALI) Tj T* -213.643 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 729.02 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL 180.1708 0 Td (UNITY / ROBLOX GAME DEVELOPER) Tj T* -180.1708 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 717.22 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.8 Tm /F1 8 Tf 9.8 TL 141.456 0 Td (Dhaka, Bangladesh | +880 1799 589 966 | ahsan015015@gmail.com) Tj T* -141.456 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 707.42 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.8 Tm /F1 8 Tf 9.8 TL 10.252 0 Td (Portfolio: ahsan015015.github.io/Portfolio | GitHub: github.com/ahsan015015 | Demos: youtube.com/channel/UCMyvm_tmhAybASFOOph7yTQ) Tj T* -10.252 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 690.02 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 1.5 Tm /F2 9.5 Tf 11 TL (PROFESSIONAL SUMMARY) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 687.82 cm
-q
-.7 w
-1 J
-.090196 .211765 .364706 RG
-n 0 0 m 528 0 l S
-Q
-Q
-q
-1 0 0 1 42 643.22 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 33.6 Tm /F1 8.6 Tf 10.55 TL (Unity and Roblox game developer with 4+ years of experience shipping casual, hypercasual, puzzle, multiplayer, and metaverse games for) Tj T* (Android, iOS, and PC. I build games from first prototype to polished release: gameplay mechanics, UI/UX, progression, real time) Tj T* (multiplayer with Photon Fusion, voice chat with Vivox, Firebase backends, and ad and IAP monetization, all on clean modular C# code. I) Tj T* (care about responsive controls, clear systems, and the small details that make a player want one more run.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 625.82 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 1.5 Tm /F2 9.5 Tf 11 TL (CORE SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 623.62 cm
-q
-.7 w
-1 J
-.090196 .211765 .364706 RG
-n 0 0 m 528 0 l S
-Q
-Q
-q
-1 0 0 1 42 610.82 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Engines & Languages:) Tj /F1 8.5 Tf ( Unity, C#, Lua \(Luau\), Playmaker, GDevelop, Roblox Studio) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 589.52 cm
-q
-BT 1 0 0 1 0 12.3 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Gameplay:) Tj /F1 8.5 Tf ( game mechanics design, level design, UI/UX implementation, game feel, combat and animation feedback, 2D and 3D) Tj T* (environments) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 578.62 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Multiplayer & Backend:) Tj /F1 8.5 Tf ( Photon Fusion, Photon PUN, Vivox voice chat, Firebase Authentication, Firestore, Realtime Database) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 567.72 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Publishing & Monetization:) Tj /F1 8.5 Tf ( IAP, AdMob, Appodeal, Yodo1, Google Play Console, store listings, analytics, post launch updates) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 546.42 cm
-q
-BT 1 0 0 1 0 12.3 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Optimization:) Tj /F1 8.5 Tf ( object pooling, procedural content generation, mobile performance profiling, low end device tuning, lighting and rendering) Tj T* (optimization) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 535.52 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Art & Tools:) Tj /F1 8.5 Tf ( Blender, Photoshop, GIMP, Premiere Pro, Visual Studio, VS Code, Git, GitHub, Agile remote teamwork) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 518.12 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 1.5 Tm /F2 9.5 Tf 11 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 515.92 cm
-q
-.7 w
-1 J
-.090196 .211765 .364706 RG
-n 0 0 m 528 0 l S
-Q
-Q
-q
-1 0 0 1 42 502.32 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.8 Tf 10.4 TL (Lead Game Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 492.82 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.5 Tm /F3 8 Tf 9.5 TL (Visiontillion | Riyadh, Saudi Arabia \(Remote\) | Oct 2025 to Present) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 470.92 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Leading a real time, cross device multiplayer arena game in the spirit of Crash Bash, owning architecture and taking it from concept) Tj T* 7.5 0 Td (toward a playable release.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 448.32 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built the core gameplay: player movement, abilities, pickups, round rules, and win and lose logic, with clean separation between) Tj T* 7.5 0 Td (gameplay, networking, UI, and backend.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 436.27 cm
-q
-BT 1 0 0 1 11 1.95 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Implemented real time state synchronization with Photon Fusion, so every player sees the same game state without noticeable lag.) Tj T* 7.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 424.22 cm
-q
-BT 1 0 0 1 11 1.95 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built the full lobby and matchmaking flow: create and join, player slots, ready check, then match start and end.) Tj T* 7.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 401.62 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Handled player login and the friend system with Firebase Auth, Firestore, and Realtime Database, and integrated Vivox voice chat in) Tj T* 7.5 0 Td (lobbies and matches with mute controls.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 379.02 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built most of the UI \(menus, lobby, HUD, scoreboards, result screens\) and optimized bandwidth, sync settings, and builds for low end) Tj T* 7.5 0 Td (phones.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 366.97 cm
-q
-BT 1 0 0 1 11 1.95 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Break down tasks for the team, review builds, and coordinate with designers and artists.) Tj T* 7.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 353.37 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.8 Tf 10.4 TL (Game Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 343.87 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.5 Tm /F3 8 Tf 9.5 TL (Gamalith Studio | Bangladesh | Jan 2025 to Sep 2025) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 321.97 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Developed and released casual 2D puzzle and hypercasual Android games in Unity, owning core mechanics, progression systems, and) Tj T* 7.5 0 Td (procedural gameplay.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 299.37 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Ball Sorting Puzzle: built drag and drop movement, move validation and feedback, a puzzle randomizer that raises difficulty, win) Tj T* 7.5 0 Td (detection, and the full UI from level select to result popups.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 276.77 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.046124 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Bus Stop Rush: one hand runner controls, obstacles and fail states, procedural spawning, scoring with best score saving, speed scaling,) Tj T* 0 Tw 7.5 0 Td (and game feel work on camera, effects, and audio.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 254.17 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Double Dash: tight timing based arcade controls, instant restart loop with rising speed, combos and best score saving, plus dash trails,) Tj T* 7.5 0 Td (screen shake, and hit flashes.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 231.57 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.021143 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (OMG This Place Is DISGUSTING \(Roblox\): designed levels for schools, malls, offices, and restaurants, set the difficulty flow, and added) Tj T* 0 Tw 7.5 0 Td (Luau gameplay features for cleaning tasks.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 208.97 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.000636 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Optimized for low end devices with object pooling and low draw calls, integrated art, animation, and audio, and pushed releases through) Tj T* 0 Tw 7.5 0 Td (Google Play Console.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 195.37 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.8 Tf 10.4 TL (Unity Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 185.87 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.5 Tm /F3 8 Tf 9.5 TL (RMGames Studio | Aug 2024 to Nov 2024) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 163.97 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built explorable 3D environments and core gameplay systems for a Unity metaverse product, including layout, props, colliders, triggers,) Tj T* 7.5 0 Td (and interactive objects.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 141.37 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.101674 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Implemented movement and interaction systems, basic objectives, and an engagement loop, and added social features that give players) Tj T* 0 Tw 7.5 0 Td (reasons to explore and return.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 118.77 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Prepared and optimized assets in Blender, then optimized levels through geometry, lighting, occlusion, and render settings; supported) Tj T* 7.5 0 Td (cross platform builds, bug fixing, and QA.) Tj T* ET
-Q
-Q
- 
-
-endstream
 endobj
 5 0 obj
 <<
-/F1 6 0 R
-/F2 7 0 R
-/F3 8 0 R
+/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
 >>
 endobj
 6 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Contents 11 0 R /MediaBox [ 0 0 612 792 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Contents 12 0 R /MediaBox [ 0 0 612 792 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
+/PageMode /UseNone /Pages 10 0 R /Type /Catalog
 >>
 endobj
 9 0 obj
 <<
-/Contents 10 0 R
-/MediaBox [ 0 0 612 792 ]
-/Parent 2 0 R
-/Resources <<
-/Font 5 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/Author (Ahsan Ali) /CreationDate (D:20261218052443+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261218052443+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Ahsan Ali \205 Unity Game Developer CV) /Trapped /False
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 1976
+/Count 2 /Kids [ 6 0 R 7 0 R ] /Type /Pages
 >>
-stream
-Gau`SgN)%,&:O:Sm%`!+)3GO`a\S0JgJQ"O<D.5-1OamG843n"/-5U1aiF-,8_K+U/*Z-W39CBH@e]6*fnE3Br:?u(;+br?TXVs*q#N'JjS-;./PbPDZ1m]n1XbGf.iNYb5r7R*_k-<-aQlkk\./^/2l'ork7,!G7`cU&]jW;(Pt/E-EO+b]FM!l:GFuHP&'Ld`p,D`7k.I5ApkCd04Mc=m[75uf)3)!IqFDn,WT/d/rGA)4V7jsGcUYXUE_3h6P^,>HKj,FsbSsa`6]5=(s!K=Nh1=b`L/4,)M7'.0b_h!"-@Z#VND2(!Id",m;2Wu86*,_I:dN#`YX)Xsj2j@Wn*T`@h]<"2AHd7T#.o"%;FqOI,IPX)n]@fWfBqNQRrr)a_R"s6HJpJVb7==cX8Z[fQtGH8%pIE:Q*E)0nPEb3/RiE-4Ih7[Jkcl=1N5#,qsI5Jr1V_\]R/Xicg7[&ppH/uLDDTL+'*hE`<M:GMI&`7>$$0f?S1*.:G,WYj2+oF5g*&>8)T8-XgH4rh=BKm_7^!o-nifUOObnF[4*j\UI*gp,.=_4WQ_`+Y&1eU.MVm'9GYKRIPi@9:.DCl:/p@0F_P5YQdbX4Q&"j4RaXj-aP2tsDXoQlhCeHoL]%HQr?1aXOD/`lUfFC:K9Rgf*s#p)!/o37`JpsMMF<]M\:uFJ:=K:G&@i!I(n$CrPj?cG-pBH1#%YC(9Im2C:>qZd[P*3T[>6Ni)KtJ=@RHQ'Zn/#_Y$?Z:.BTDq]><k.]^Q/YGu#)uRF41WUctG,O"31T89q*EF1-hp[M1UID#eXP/AGb($H[kj;efd@6*?Kaj$t&>Kk.#1F#N"TnE\7HBlS&`=!o;Z=_Y@lON0a/ZUH3ZJX^U)p&O9l:fJ3abT,;_lX]i0G4#TAYJ1fKDtn_\I0\pm"'@PFQqAI0U8[.Q!Q@)u8CBB6!7&^ODR8l7"&`\G,u$iMj*YfjCV[X1lSJWhSRKP\mZSHkdikN1^Xqpje+dmWnWh8"(a%>_q9eHSG]>R6fu<dU\=;r?\efUDc,tGK9qQlaeHHZ<X>34)%0j=_.=M"`.!'TZp:f"!W9[]"gq&U*r'E\Tc:[I<Ljgub)M*6e\Fqca&$*,%WWdO*l\Ys_];mjqFI=S%:Q\[O=\c)a`=9O[M:=(2%bs#r=kuC-/8EY=.caK0$+=4G>HA/Ka0oHsbJ!JE\hSDN@oNSr8VGj/+2[!NfDg\`C5L#@6EhiWXAQiI5kP;B#:Se4p,SQaQ@Pjd?aYIl$D99\A@<DeHIJ`Y./)GaS1[E5s/VIHh.J;SAVMt]1FAu(_L*Q-ED]+P+8l,C#epN8WqE))ZcT+SM6AeZQrK.>XPNY=i;K:&s7t=S/J;V4Fg,FlBel6O>g=/7pF"_JHsr>pgbF_p\cKF)]rVijQ'PT=^M4O.-WKaJQ<'NF-o$H,6&HZA!['eRR_>X&eqp[DFWXM(55^8(#rjM*\Jn*gq^[*8G>e.480/-$^o9+(]e/SVWHI4c'%t?Udt=$0.3-I[$6>Og;P]%fOAji.h@tI/E`"INQUuVXlTOmB?S1q@PKWK00g1$$'6?_BVEO`E&s$PS[cX&B*O;T4dmadqpmK>HHLo3FQU#&Ejs>=3RRb`Mk\63sRb]&gR3BM7jVc)cDUN.FjBCt>^rInfS%8D+4CK=CA?o;OpGA2_2/F)YHYgH@oC:A#D4]&eWNHn*?]g/Gj?AE4gb>64+thPlCp]LD1i&:C>`5-RFo'taRg&F$ah1N&B*$7a$g:8ukQrsbNTCtdNg';a)o%^=UWI&hoH0XPo_n=U`S"l_6Z4[J]&.Zeo_-1>Rb$HWd/F!tJBBr%EbZ+k@Qqro_Pjt=l?qHcfsm@2>4@ZRfspIrbu/9*1o0>l"GTW*:JpenHs5CgZD_pe+.T>ug-(+]BB'!8op-SA<?DXllY)7]d//]b91:HhSD#p#[nNBgd$Nsh'UjMN@NF@+=?`nr[.bZ<<Nb9~>
-endstream
 endobj
 11 0 obj
 <<
-/Author (Ahsan Ali)
-/CreationDate (D\07220261111053230\05300\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261111053230\05300\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (US style ATS friendly resume)
-/Title (Ahsan Ali\054 Unity and Roblox Game Developer Resume)
-/Trapped /False
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2610
 >>
+stream
+Gau`U>uTdn&q/qEW+r?@fXnu<Nq5,(2[#Mi?3[\AgtGsi08ckk)JgoSaY;D:++K>^a#9%;?$7'B.6\`^eU>qqqR"6gD1&nfH]SeZE_VS??/g1kH:_B!n]CG-3P.KMj1m6IG'eJdpH3g6&j1ACcgCF\`::LShfXe)l$H]c87ZfB@r?!&Q4hjDLt=Pn4_r^kqG,)KVq3(P*.=?<0$3<dnh[iU6E^>WNp7_(M;RgqfTGl8lU]boJ%VoHFLN4$Y5-n,A[hC0No0L6`TB*.f,O:3-B+J#3u3`3PN3Z#^VdNV=fhE[VAhXdDj4jjWa'pZB"*u;U&VchS_V0oE@j(da#`F-S6iC<mrV!:BoAM.1l?"ge-^*l1)SsBrbtE>KAdA7^Ce%T1i9j1r;1]&:`_]L81It^(AE&7BYV@3U#ugl5Gpj5V22[,?h_Nr\6`_SLPt25!PJBHouCn=SeRg6e`5@VV;%:24\g4uIlA8>B#W_NG'/6lT22UB7i0,A0tB9uHEqI9hs#9ArVKl@O,neHlcJM26#,:PLd)k?-FmVAhds8Yka$C9*sOXk<p*>5@8CEX3o:$Pir;>'N(QOWP,tK^18VKOBh[/\XPk]>(g1B3%XAs)n!)0U,b7jH_3?-:+\<jn4D+<_FR3hK3Lm9U^hM"-$OKVrH;cS2O%@\EJ[lPYN5eAV_lKS6;_"uMf%.31@gQ49_m*6[+SV$Ao6H"%fY$!!k',$e8!],!$qhTr^ZBI*4#29:+r6.RRBD3tOn27L_rk:1"]`d8,QHkLibL'bLk[)):JcVIR97DeCDF2$6=dBIr?A#)6dEj)G&L)n%>k=4;C!S+/bEZ"LgEZ874UV91[>0>K/a7JlRd9+0K51r\S36cVFu$ThB.E,!8H#?SLndb/!t=J:YTd5X4$\`Qd,;?G"/X\`ZHi]@hd5d5Eh"`H%Q4T+mSq$Q]5(8IGd1ha?#q0L^g%+R;Hr+_g9!A/Cj3+"SM=HguabkX5,f(SK8U?JoiS=jf:tiJe_"*J2<20LYIb?:\SIAI.Os1<h@qW7TsI0j6$(?4PS_N"0ZpYT?q/$>F(#UU46-/<B[BW)Bbg(1,3:D=DVf",*62tjJ>[boX=P;^djf!!@Jp&n!aJQ$]3#n@2HPt.Fg8Y=Bhog:2n]/&Co)oj7g/=LF22[T?*p6h<ff+P_N**Yk=Y/a!+M-L;TbtL@A]d(*UP/OoL87\>JPPk^&5oPmB`3<FpbmpJcku4>n'"Pm/IaO(\gg5Vca,KGmmkP@Xh'4a/7\?8Dl=6Gs3J>iCY&Y2I^M>=Cb8LSHW7>-R$(!OiEu/=s7#>sciT82DS3h!PSCT(p%erTs:Cfkb\P3H"'MI])A=YL)6V\$Gn4gbN<fJp>er59J0Q+uK2poDUG&XRk2;S_I;`T?B7`M;6D^K4]Dr5?8mt!bA)r+#Y\DNQh0PL8u)X;e,kG8\3i%YJ6Wgk?(IWU91U#N@Dd2P0]`O,?+(;Lul`b^[4(FcELS`<827dmIh*lW^K%_rP%(i)shUtXk@qCf.N^4C<aV/ZN/LaV+[l$-jc\Gl3Q\alg:!9<3hbNXTfIK_Tde-U#GOR#"?o'pYI+f8[=AEM&I3F;'b.]j\6Ck&qftH+[$n%Ao%;Gh1T`X(7V5r4?\]*$i3T9K3SqPIJIL''XBsY*V-Wpr1fW0,>WnTJ\oubHK6gspStA$V1<RpE8Xb.R,qZX:T`:%.d0uJA_V475sJnrX_LjZbEekK9pJ_eWX0LNphp5XUl[Z/L'Lo"Q2him]o]]SX@qVE\mm6Aa?r7%dE']r?5eZ,%1nCg;c0PQ#M@i^FjU=mHghf)1WB"+c'2_n/n=t].R::8$a-Go"YGPQTL,GD\u7Ja@66\V4FpHdL#qb]-&OYRh]hd!&/)BZo;#-OR]9S'6OuR)dtPkAa\Huhe:s3nT2Q%NVj/.K.$-+lP\<OMVKhu"j"4GWhOpp(>t$gj8*>W9XMB;;^n:)L*`UmTle:h:1H`H&`7qcTQ.%7+lX+B&dVeIJDc1g>bG@?p;gM!-OKFM&7Jb]WX)dDjAo8rk+n43N8YLe(6B$n2=J-U+b]DZrMi/"GaItN*eo,-BTahS8(1n3=J,>8>]6H=$eu8@W8HSrl;XmqXbDX+g?/0iZo\'jb^=/5u1.*g)f&AFi^N0j0;X<9d.E+H<a4q(j-T&h6!"(WV9X?t`1_\k?VGMDcH^:X2%aq>t(9na(nY!gV`ZgBVlo`@c)@8<1ea'sZ<qE'QTN7)[3+=3BU^4:Ln'CcK=%L"32L?*oASb(PdGT6+G+$OkC-F;eWnj8Rl@%)EB`cHG^M#aQoCaic]A)k*+MH)bIB[pX5E=Pi=_-1@ce87pgtBIA)SNc[M!oKNI=$".]mGr$0q#QSBB^Fle20%keJOH4\ZIH<[=i6$qH*#SktPEGI8eG!pCud0c<qq*d#'D!(+'G4;Wq[<bdB[>M.gF,W35*O%s>*hdXH$ORT_Il,+ESd<%1k<XDM'oM%Z?5S\;QB=SbQ[(H;+$'0'fb<Yt@@V(ES8s+<Yl9.j_,L0l^4D>lABdsI9U]O5EGO^Bsg'sn9+Vd[B7REFOtfcl?KD5cNVbc&O@5nMioi&$,MIufMk7pD(-rrZ8o*_-~>endstream
 endobj
 12 0 obj
 <<
-/Length 9750
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1439
 >>
 stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-BT /F1 7.4 Tf 8.88 TL ET
-.294118 .333333 .388235 rg
-.835294 .854902 .882353 RG
-.5 w
-n 36 33.12 m 576 33.12 l S
-BT 1 0 0 1 36 24.48 Tm (Ahsan Ali  |  ahsan015015@gmail.com  |  ahsan015015.github.io/Portfolio) Tj T* ET
-BT 1 0 0 1 538.149 24.48 Tm (Page 1 of 2) Tj T* ET
-Q
-q
-1 0 0 1 42 741.02 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 2 Tm /F2 18.5 Tf 20.5 TL 213.643 0 Td (AHSAN ALI) Tj T* -213.643 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 729.02 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL 180.1708 0 Td (UNITY / ROBLOX GAME DEVELOPER) Tj T* -180.1708 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 717.22 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.8 Tm /F1 8 Tf 9.8 TL 141.456 0 Td (Dhaka, Bangladesh | +880 1799 589 966 | ahsan015015@gmail.com) Tj T* -141.456 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 707.42 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.8 Tm /F1 8 Tf 9.8 TL 10.252 0 Td (Portfolio: ahsan015015.github.io/Portfolio | GitHub: github.com/ahsan015015 | Demos: youtube.com/channel/UCMyvm_tmhAybASFOOph7yTQ) Tj T* -10.252 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 690.02 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 1.5 Tm /F2 9.5 Tf 11 TL (PROFESSIONAL SUMMARY) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 687.82 cm
-q
-.7 w
-1 J
-.090196 .211765 .364706 RG
-n 0 0 m 528 0 l S
-Q
-Q
-q
-1 0 0 1 42 643.22 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 33.6 Tm /F1 8.6 Tf 10.55 TL (Unity and Roblox game developer with 4+ years of experience shipping casual, hypercasual, puzzle, multiplayer, and metaverse games for) Tj T* (Android, iOS, and PC. I build games from first prototype to polished release: gameplay mechanics, UI/UX, progression, real time) Tj T* (multiplayer with Photon Fusion, voice chat with Vivox, Firebase backends, and ad and IAP monetization, all on clean modular C# code. I) Tj T* (care about responsive controls, clear systems, and the small details that make a player want one more run.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 625.82 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 1.5 Tm /F2 9.5 Tf 11 TL (CORE SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 623.62 cm
-q
-.7 w
-1 J
-.090196 .211765 .364706 RG
-n 0 0 m 528 0 l S
-Q
-Q
-q
-1 0 0 1 42 610.82 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Engines & Languages:) Tj /F1 8.5 Tf ( Unity, C#, Lua \(Luau\), Playmaker, GDevelop, Roblox Studio) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 589.52 cm
-q
-BT 1 0 0 1 0 12.3 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Gameplay:) Tj /F1 8.5 Tf ( game mechanics design, level design, UI/UX implementation, game feel, combat and animation feedback, 2D and 3D) Tj T* (environments) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 578.62 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Multiplayer & Backend:) Tj /F1 8.5 Tf ( Photon Fusion, Photon PUN, Vivox voice chat, Firebase Authentication, Firestore, Realtime Database) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 567.72 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Publishing & Monetization:) Tj /F1 8.5 Tf ( IAP, AdMob, Appodeal, Yodo1, Google Play Console, store listings, analytics, post launch updates) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 546.42 cm
-q
-BT 1 0 0 1 0 12.3 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Optimization:) Tj /F1 8.5 Tf ( object pooling, procedural content generation, mobile performance profiling, low end device tuning, lighting and rendering) Tj T* (optimization) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 535.52 cm
-q
-BT 1 0 0 1 0 1.9 Tm 10.4 TL /F2 8.5 Tf .12549 .129412 .141176 rg (Art & Tools:) Tj /F1 8.5 Tf ( Blender, Photoshop, GIMP, Premiere Pro, Visual Studio, VS Code, Git, GitHub, Agile remote teamwork) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 518.12 cm
-q
-.090196 .211765 .364706 rg
-BT 1 0 0 1 0 1.5 Tm /F2 9.5 Tf 11 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 515.92 cm
-q
-.7 w
-1 J
-.090196 .211765 .364706 RG
-n 0 0 m 528 0 l S
-Q
-Q
-q
-1 0 0 1 42 502.32 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.8 Tf 10.4 TL (Lead Game Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 492.82 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.5 Tm /F3 8 Tf 9.5 TL (Visiontillion | Riyadh, Saudi Arabia \(Remote\) | Oct 2025 to Present) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 470.92 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Leading a real time, cross device multiplayer arena game in the spirit of classic console party brawlers, owning architecture and) Tj T* 7.5 0 Td (taking it from concept toward a playable release.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 448.32 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built the core gameplay: player movement, abilities, pickups, round rules, and win and lose logic, with clean separation between) Tj T* 7.5 0 Td (gameplay, networking, UI, and backend.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 436.27 cm
-q
-BT 1 0 0 1 11 1.95 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Implemented real time state synchronization with Photon Fusion, so every player sees the same game state without noticeable lag.) Tj T* 7.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 424.22 cm
-q
-BT 1 0 0 1 11 1.95 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built the full lobby and matchmaking flow: create and join, player slots, ready check, then match start and end.) Tj T* 7.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 401.62 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Handled player login and the friend system with Firebase Auth, Firestore, and Realtime Database, and integrated Vivox voice chat in) Tj T* 7.5 0 Td (lobbies and matches with mute controls.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 379.02 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built most of the UI \(menus, lobby, HUD, scoreboards, result screens\) and optimized bandwidth, sync settings, and builds for low end) Tj T* 7.5 0 Td (phones.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 366.97 cm
-q
-BT 1 0 0 1 11 1.95 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Break down tasks for the team, review builds, and coordinate with designers and artists.) Tj T* 7.5 0 Td ET
-Q
-Q
-q
-1 0 0 1 42 353.37 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.8 Tf 10.4 TL (Game Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 343.87 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.5 Tm /F3 8 Tf 9.5 TL (Gamalith Studio | Bangladesh | Jan 2025 to Sep 2025) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 321.97 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Developed and released casual 2D puzzle and hypercasual Android games in Unity, owning core mechanics, progression systems, and) Tj T* 7.5 0 Td (procedural gameplay.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 299.37 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Ball Sorting Puzzle: built drag and drop movement, move validation and feedback, a puzzle randomizer that raises difficulty, win) Tj T* 7.5 0 Td (detection, and the full UI from level select to result popups.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 276.77 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.046124 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Bus Stop Rush: one hand runner controls, obstacles and fail states, procedural spawning, scoring with best score saving, speed scaling,) Tj T* 0 Tw 7.5 0 Td (and game feel work on camera, effects, and audio.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 254.17 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Double Dash: tight timing based arcade controls, instant restart loop with rising speed, combos and best score saving, plus dash trails,) Tj T* 7.5 0 Td (screen shake, and hit flashes.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 231.57 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.021143 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (OMG This Place Is DISGUSTING \(Roblox\): designed levels for schools, malls, offices, and restaurants, set the difficulty flow, and added) Tj T* 0 Tw 7.5 0 Td (Luau gameplay features for cleaning tasks.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 208.97 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.000636 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Optimized for low end devices with object pooling and low draw calls, integrated art, animation, and audio, and pushed releases through) Tj T* 0 Tw 7.5 0 Td (Google Play Console.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 195.37 cm
-q
-.12549 .129412 .141176 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.8 Tf 10.4 TL (Unity Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 185.87 cm
-q
-.294118 .333333 .388235 rg
-BT 1 0 0 1 0 1.5 Tm /F3 8 Tf 9.5 TL (RMGames Studio | Aug 2024 to Nov 2024) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 163.97 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Built explorable 3D environments and core gameplay systems for a Unity metaverse product, including layout, props, colliders, triggers,) Tj T* 7.5 0 Td (and interactive objects.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 141.37 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td -0.101674 Tw 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Implemented movement and interaction systems, basic objectives, and an engagement loop, and added social features that give players) Tj T* 0 Tw 7.5 0 Td (reasons to explore and return.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42 118.77 cm
-q
-BT 1 0 0 1 11 12.5 Tm -7.5 0 Td 10.55 TL /F1 8.6 Tf .12549 .129412 .141176 rg (\177) Tj ( ) Tj ( ) Tj (Prepared and optimized assets in Blender, then optimized levels through geometry, lighting, occlusion, and render settings; supported) Tj T* 7.5 0 Td (cross platform builds, bug fixing, and QA.) Tj T* ET
-Q
-Q
- 
-
-endstream
+Gau`S8TWl\'YaHG]Mj]`5Xl][aU&oI_itrAE9/jAVU\5.8DQlk0V7irT@ZC2@cJW:SP%k87(;%H^$dQHTo1#-qPFG3q&E-oqVVT4?\0AF&^7H;EdmT2M-n"8GO_mZLA4IN4RZ>6.QqK6]9R(!9Q4M$M8\g;n7%b$W$4PCmMV:C:.abqW=kTNDr5R>1Lh(Ni=X@l899qJSc&ug5@FJK1\M\N4+grYGer'KXkjTm5rT)-9+^`'`2NPJ4u;p.M:&iri9BqSGkS50JKHi5rf0q;)mm?SrI/;[%34rkhcCFSom+JV/=.YUJ.c]j%Y\/,6nK\ge$)fWJ5Sr`bsTUg85LjM7'edJ.?*6oCUcpkKbGkUnc8MP)cl/\glL3O48",ko2N(9,[*S]:s,<ob^2&Z'e6m_GS$.u*C'p;`+3,;3@gINLrpX(e4CBN[K/9P+Y9U%>&u.HTW(lr6lRm6%*#I&R]$?2Lu8FkpeLLPJ<j4]a.i"prYI2G1#c.E(\TPnOUE;RMCHHN9<iQ0M[h1/.'93]P+W-'QDIPUl:T25\MJ4^0MIrC&T+=Q@*8ZfD^;bR.&AhmS6/'5hus1nWaOH!n;4TTnGL(_HNWbhTHD-:G[WgmUVY,B)h@D/6!'&G27pN8]U3&d?o#FmKMSpa[_#j!Y)W0c=QB(P(YtHbSVTnLJ7pY+!dr.!G#3)gD"Sk?I$:;Is#Ol+X:LSZCRF3G@8M6ahj[f1E%e_HJ5[;B6qLq[,>:$rSGY@tGgP4AFHB5rO4\PlH#CE.%#FMYUX;:rUiOqM$\fW6S@5]_X;J#E?<;i$YeD+''#%UkC3,>f>.%hS5%EH8=;:r(<`R6W;D9A:AH4PC[QMF3\:=5;I%6B?Z]'pTE9etFY'GkV2rnPb],><selatrO=698&??:%;f:=$bk6PZe-Sg:@&cCoF+I'B0Y7)E3raZ"2Z_(Ln=n4F1&SrQebJ%X>erP_g,1(s@'!cnSmC0uk2Y3sK8Gu<74u>5S&-UZ>@K<+f6kPtGhG6,6RFFS&W5f@&'Bd7gNgA@`)u,UYuEt2*!&Kk#feOA$_%grYAJ+#1q-J5jcXLpNl'5U@:Y2n'8mEi[2Zr/`O*kNH;e64#2F3Q@EH9i@r41DFC/B!<[6D@Z`2Imque6Y(W`Qf_-cY6.T%jF6\>#t,<*MrU:<Bf87f:@WD:,^m5>(5=d145iLqmG>#YU.W5mWKQLM8jD:=)l-12,-LLq-6$Lq4R,(DP<hE2K*8,!h;q=sCOLsb_9)nc2%Mupakqlb9&UMqB7&o1+UN,g6nX80-GD@7p\iGPD2X5pRT;A1C^1#g_c^nf9%O2DJ5]C=\dq/A//42cp+0Y[L12nf"lpkLi%rVp7C$2]@WhBW%'4fatWcFkOlp@8<I9G>hHA,PprDDJin\3/T]J5BTmo:'$5JGPSSicIu[8ap]i*TN3sbl~>endstream
 endobj
 xref
 0 13
 0000000000 65535 f 
-0000000015 00000 n 
-0000000083 00000 n 
-0000000148 00000 n 
-0000000338 00000 n 
-0000010120 00000 n 
-0000010171 00000 n 
-0000010278 00000 n 
-0000010390 00000 n 
-0000010505 00000 n 
-0000010695 00000 n 
-0000012764 00000 n 
-0000013125 00000 n 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000337 00000 n 
+0000000446 00000 n 
+0000000556 00000 n 
+0000000751 00000 n 
+0000000946 00000 n 
+0000001015 00000 n 
+0000001316 00000 n 
+0000001382 00000 n 
+0000004084 00000 n 
 trailer
 <<
+/ID 
+[<47dd22be9d3491c794f4d2feecf3212a><47dd22be9d3491c794f4d2feecf3212a>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 9 0 R
+/Root 8 0 R
 /Size 13
-/Root 1 0 R
-/Info 11 0 R
-/ID [ <57de9e619b053dbcd03ff4c3dfd961e3> <57de9e619b053dbcd03ff4c3dfd961e3> ]
 >>
 startxref
-22928
+5615
 %%EOF
